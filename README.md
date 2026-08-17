@@ -59,3 +59,4 @@ The task list keeps visible ordering deterministic.
 No generated assets or machine-specific files belong in the repository.
 The application uses one root React package and npm as its package manager.
 Verification should be run with Node 20 before submission.
+Baseline commit history intentionally preserves incremental project development.
