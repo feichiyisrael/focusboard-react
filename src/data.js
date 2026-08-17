@@ -1,3 +1,5 @@
+export const taskStatuses = ['Todo', 'In progress', 'Done'];
+
 export const initialTasks = [
   { id: 't1', title: 'Review onboarding flow', owner: 'Maya', status: 'In progress', priority: 'High' },
   { id: 't2', title: 'Write release notes', owner: 'Jon', status: 'Todo', priority: 'Medium' },
