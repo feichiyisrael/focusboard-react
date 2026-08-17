@@ -54,3 +54,4 @@ Status filters only change which tasks are visible.
 ## Selection behavior
 
 Selection is identified by stable task IDs rather than rendered positions.
+Task cards use stable IDs for React keys and selection.
