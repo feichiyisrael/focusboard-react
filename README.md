@@ -34,3 +34,5 @@ npm run build
 - docs: clarify local development workflow
 
 - test: add keyboard-oriented interaction guidance
+
+- docs: document task filtering semantics
