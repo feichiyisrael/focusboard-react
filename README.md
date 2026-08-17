@@ -30,3 +30,5 @@ npm run build
 - Keep reusable task UI in `src/components/`.
 - Keep application state in `src/App.jsx` unless it belongs to a smaller component.
 - Prefer derived values during render over effects that mirror state.
+
+- docs: clarify local development workflow
