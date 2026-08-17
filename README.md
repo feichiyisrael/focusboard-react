@@ -1,0 +1,32 @@
+# FocusBoard
+
+FocusBoard is a small React task-management dashboard for organizing personal work items by status and priority.
+
+## Stack
+
+- React 18
+- Vite
+- Vitest + Testing Library
+- Node.js 20
+- npm
+
+## Development
+
+```bash
+npm ci
+npm run dev
+```
+
+## Verification
+
+```bash
+npm test
+npm run build
+```
+
+## Project conventions
+
+- Keep task data in `src/data.js`.
+- Keep reusable task UI in `src/components/`.
+- Keep application state in `src/App.jsx` unless it belongs to a smaller component.
+- Prefer derived values during render over effects that mirror state.
