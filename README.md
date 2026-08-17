@@ -38,3 +38,7 @@ npm run build
 - docs: document task filtering semantics
 
 - docs: document selection semantics
+
+## Accessibility
+
+Task controls use native buttons and checkboxes so keyboard interaction follows browser semantics.
