@@ -32,7 +32,7 @@ export default function App() {
   };
 
   return (
-    <main className="app-shell">
+    <main className="app-shell" data-testid="app-shell">
       <header className="hero">
         <div>
           <p className="eyebrow">WORKSPACE</p>
