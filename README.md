@@ -42,3 +42,7 @@ npm run build
 ## Accessibility
 
 Task controls use native buttons and checkboxes so keyboard interaction follows browser semantics.
+
+## Search behavior
+
+Search matches task titles and owners without changing the underlying task collection.
