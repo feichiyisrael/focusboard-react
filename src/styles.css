@@ -2,7 +2,7 @@
 * { box-sizing: border-box; }
 body { margin: 0; min-width: 320px; }
 button, input { font: inherit; }
-.app-shell { width: min(960px, calc(100% - 32px)); margin: 0 auto; padding: 48px 0 64px; }
+.app-shell { isolation: isolate; width: min(960px, calc(100% - 32px)); margin: 0 auto; padding: 48px 0 64px; }
 .hero { margin-bottom: 28px; }
 .eyebrow { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .14em; }
 h1 { margin: 0; font-size: clamp(32px, 6vw, 52px); }
@@ -29,4 +29,4 @@ h1 { margin: 0; font-size: clamp(32px, 6vw, 52px); }
 .empty-state { padding: 36px 18px; text-align: center; border: 1px dashed #cbd2df; border-radius: 14px; background: #fff; }
 .empty-state h2 { margin: 0; font-size: 18px; }
 .empty-state p { margin: 8px 0 0; color: #687286; }
-@media (max-width: 600px) { .app-shell { width: min(100% - 24px, 960px); padding-top: 32px; } .task-card { align-items: flex-start; flex-direction: column; } }
+@media (max-width: 600px) { .app-shell { isolation: isolate; width: min(100% - 24px, 960px); padding-top: 32px; } .task-card { align-items: flex-start; flex-direction: column; } }
