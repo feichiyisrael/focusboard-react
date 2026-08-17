@@ -6,6 +6,7 @@ import App from './App';
 describe('FocusBoard', () => {
   it('shows all tasks by default', () => {
     render(<App />);
+    expect(screen.getByTestId('app-shell')).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Review onboarding flow' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Refresh empty states' })).toBeInTheDocument();
     expect(screen.getByText('Showing 5 of 5 tasks')).toBeInTheDocument();
