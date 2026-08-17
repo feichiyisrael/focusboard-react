@@ -4,12 +4,13 @@ import TaskCard from './components/TaskCard';
 import EmptyState from './components/EmptyState';
 
 const filters = ['All', 'Todo', 'In progress', 'Done'];
+const EMPTY_QUERY = '';
 const filterLabels = { All: 'All tasks', Todo: 'To do', 'In progress': 'In progress', Done: 'Completed' };
 
 export default function App() {
   const [tasks] = useState(initialTasks);
   const [filter, setFilter] = useState('All');
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState(EMPTY_QUERY);
   const [selectedIds, setSelectedIds] = useState(new Set());
 
   const visibleTasks = useMemo(() => {
