@@ -1,0 +1,32 @@
+:root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #172033; background: #f4f6fa; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+.app-shell { width: min(960px, calc(100% - 32px)); margin: 0 auto; padding: 48px 0 64px; }
+.hero { margin-bottom: 28px; }
+.eyebrow { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .14em; }
+h1 { margin: 0; font-size: clamp(32px, 6vw, 52px); }
+.hero p:last-child { margin: 10px 0 0; color: #5c667a; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.filters button { border: 1px solid #cbd2df; background: #fff; border-radius: 999px; padding: 9px 15px; cursor: pointer; }
+.filters button[aria-pressed="true"] { border-color: #172033; font-weight: 700; }
+.search-label { display: grid; gap: 7px; margin-bottom: 18px; font-size: 13px; font-weight: 700; }
+.search-label input { width: 100%; border: 1px solid #cbd2df; border-radius: 10px; padding: 11px 12px; background: #fff; font-weight: 400; }
+.search-label input:focus-visible, .filters button:focus-visible, .selection-toolbar button:focus-visible { outline: 3px solid #a9c7ff; outline-offset: 2px; }
+.task-count { margin: 0 0 8px; color: #687286; font-size: 13px; }
+.selection-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.selection-summary { margin: 0; color: #5c667a; font-size: 14px; }
+.selection-toolbar button { border: 0; background: transparent; text-decoration: underline; cursor: pointer; color: #172033; padding: 4px; }
+.task-list { display: grid; gap: 12px; }
+.task-card { display: flex; align-items: center; gap: 16px; padding: 18px; border: 1px solid #dfe4ec; border-radius: 14px; background: #fff; box-shadow: 0 4px 16px rgb(23 32 51 / 5%); }
+.task-card.is-selected { border-color: #6d86ad; }
+.task-card input { width: 18px; height: 18px; flex: 0 0 auto; }
+.task-card > div:nth-child(2) { flex: 1; }
+.task-card h2 { margin: 0; font-size: 17px; }
+.task-card p { margin: 5px 0 0; color: #687286; }
+.task-meta { display: flex; align-items: center; gap: 10px; color: #687286; font-size: 13px; }
+.task-meta .status { color: #172033; white-space: nowrap; font-weight: 700; }
+.empty-state { padding: 36px 18px; text-align: center; border: 1px dashed #cbd2df; border-radius: 14px; background: #fff; }
+.empty-state h2 { margin: 0; font-size: 18px; }
+.empty-state p { margin: 8px 0 0; color: #687286; }
+@media (max-width: 600px) { .app-shell { width: min(100% - 24px, 960px); padding-top: 32px; } .task-card { align-items: flex-start; flex-direction: column; } }
