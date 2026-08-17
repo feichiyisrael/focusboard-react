@@ -24,7 +24,7 @@ h1 { margin: 0; font-size: clamp(32px, 6vw, 52px); }
 .task-card > div:nth-child(2) { flex: 1; }
 .task-card h2 { margin: 0; font-size: 17px; }
 .task-card p { margin: 5px 0 0; color: #687286; }
-.task-meta { display: flex; align-items: center; gap: 10px; color: #687286; font-size: 13px; }
+.task-meta { flex-wrap: wrap; display: flex; align-items: center; gap: 10px; color: #687286; font-size: 13px; }
 .task-meta .status { color: #172033; white-space: nowrap; font-weight: 700; }
 .empty-state { padding: 36px 18px; text-align: center; border: 1px dashed #cbd2df; border-radius: 14px; background: #fff; }
 .empty-state h2 { margin: 0; font-size: 18px; }
