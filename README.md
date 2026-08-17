@@ -57,3 +57,4 @@ Selection is identified by stable task IDs rather than rendered positions.
 Task cards use stable IDs for React keys and selection.
 The task list keeps visible ordering deterministic.
 No generated assets or machine-specific files belong in the repository.
+The application uses one root React package and npm as its package manager.
