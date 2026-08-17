@@ -32,3 +32,5 @@ npm run build
 - Prefer derived values during render over effects that mirror state.
 
 - docs: clarify local development workflow
+
+- test: add keyboard-oriented interaction guidance
