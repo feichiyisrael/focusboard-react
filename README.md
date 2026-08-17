@@ -36,3 +36,5 @@ npm run build
 - test: add keyboard-oriented interaction guidance
 
 - docs: document task filtering semantics
+
+- docs: document selection semantics
