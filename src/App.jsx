@@ -3,7 +3,7 @@ import { initialTasks } from './data';
 import TaskCard from './components/TaskCard';
 import EmptyState from './components/EmptyState';
 
-const filters = ['All', 'Todo', 'In progress', 'Done'];
+const FILTERS = ['All', 'Todo', 'In progress', 'Done'];
 const EMPTY_QUERY = '';
 const filterLabels = { All: 'All tasks', Todo: 'To do', 'In progress': 'In progress', Done: 'Completed' };
 
@@ -41,7 +41,7 @@ export default function App() {
         </div>
       </header>
       <nav aria-label="Task filters" className="filters">
-        {filters.map((option) => (
+        {FILTERS.map((option) => (
           <button key={option} type="button" aria-pressed={filter === option} onClick={() => setFilter(option)}>
             {filterLabels[option]}
           </button>
