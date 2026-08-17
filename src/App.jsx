@@ -42,7 +42,7 @@ export default function App() {
       </header>
       <nav aria-label="Task filters" className="filters">
         {FILTERS.map((option) => (
-          <button key={option} type="button" aria-pressed={filter === option} onClick={() => setFilter(option)}>
+          <button key={option} type="button" aria-pressed={filter === option} onClick={() => { setFilter(option); setSelectedIds(new Set()); }}>
             {FILTER_LABELS[option]}
           </button>
         ))}
