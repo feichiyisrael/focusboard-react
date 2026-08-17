@@ -50,3 +50,7 @@ Search matches task titles and owners without changing the underlying task colle
 ## Filtering behavior
 
 Status filters only change which tasks are visible.
+
+## Selection behavior
+
+Selection is identified by stable task IDs rather than rendered positions.
