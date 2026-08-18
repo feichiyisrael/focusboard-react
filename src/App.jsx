@@ -5,7 +5,7 @@ import EmptyState from './components/EmptyState';
 
 const FILTERS = ['All', 'Todo', 'In progress', 'Done'];
 const EMPTY_QUERY = '';
-const filterLabels = { All: 'All tasks', Todo: 'To do', 'In progress': 'In progress', Done: 'Completed' };
+const FILTER_LABELS = { All: 'All tasks', Todo: 'To do', 'In progress': 'In progress', Done: 'Completed' };
 
 export default function App() {
   const [tasks] = useState(initialTasks);
